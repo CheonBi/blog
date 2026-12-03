@@ -18,7 +18,7 @@ slide: event-distance-to-mms
 ## Table Of Contents
 
 > 이전 글: [보간식보다 기준점을 먼저 고른다](/2026/09/event-distance-to-mms-series/02-distance-to-coordinate)<br />
-> 다음 글: [위치 결과 하나로 그림과 문장을 만든다](/2026/09/event-distance-to-mms-series/03-map-image-and-message)<br />
+> 다음 글: [외부 요청과 기록 사이의 틈](/2026/09/event-distance-to-mms-series/04-send-history-and-operations)<br />
 > 시리즈: [거리값을 위치로 해석하는 법](/series/event-distance-to-mms)
 
 ## 짐작하는 쿼리를 걷어내다: 실행계획이 가정을 뒤집은 과정
