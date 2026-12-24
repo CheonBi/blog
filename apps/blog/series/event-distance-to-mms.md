@@ -48,18 +48,18 @@ sequenceDiagram
 
    원본 거리와 나중에 계산하는 좌표를 분리하고 이벤트 저장과 후속 알림을 나누는 이유를 다룬다.
 
-2. [하드웨어는 한 가지의 데이터를 단 한번만 말한다.](/2026/09/linear-referencing)
+2. [하드웨어는 한 가지의 데이터를 단 한번만 말한다.](/2026/09/event-distance-to-mms-series/02-linear-referencing)
 
    선형 센서의 원본 거리에서 좌표를 계산하는 선형참조 모델과 데이터 흐름을 설명한다.
 
-3. [보간식보다 기준점을 먼저 고른다](/2026/09/event-distance-to-mms-series/02-distance-to-coordinate)
+3. [보간식보다 기준점을 먼저 고른다](/2026/09/event-distance-to-mms-series/03-distance-to-coordinate)
 
    좌표와 위치 설명에 필요한 기준점을 구분하고 정보가 모자랄 때 추정을 멈추는 이유를 살핀다.
 
-4. [이름으로 조인하던 쿼리를 외래키로 바꾸다](/2026/09/2026-09-18-query-tuning)
+4. [이름으로 조인하던 쿼리를 외래키로 바꾸다](/2026/09/event-distance-to-mms-series/04-query-tuning)
 
    관제 도식의 노드 관계를 명시적으로 옮기고 쿼리와 실행계획을 검증한 과정을 다룬다.
 
-5. [외부 요청과 기록 사이의 틈](/2026/09/event-distance-to-mms-series/04-send-history-and-operations)
+5. [외부 요청과 기록 사이의 틈](/2026/09/event-distance-to-mms-series/06-send-history-and-operations)
 
    외부 메시지 요청과 결과 기록 사이의 경계, 개인정보와 재시도 문제를 살펴본다.

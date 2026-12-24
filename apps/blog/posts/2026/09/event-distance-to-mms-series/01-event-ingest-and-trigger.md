@@ -6,6 +6,7 @@ tags:
   - event-driven
 published: true
 date: 2026-09-18
+updated: 2026-12-24 09:00:35
 description: 원본 거리와 파생 위치를 구분하고, 이벤트 저장 뒤에 후속 처리를 예약하는 이유를 살펴본다.
 series: 거리값을 위치로 해석하는 법
 seriesOrder: 1
@@ -17,7 +18,7 @@ slide: event-distance-to-mms
 ## Table Of Contents
 
 > 시리즈: [거리값을 위치로 해석하는 법](/series/event-distance-to-mms)<br />
-> 다음 글: [하드웨어는 한 가지의 데이터를 단 한번만 말한다.](/2026/09/linear-referencing)
+> 다음 글: [하드웨어는 한 가지의 데이터를 단 한번만 말한다.](/2026/09/event-distance-to-mms-series/02-linear-referencing)
 
 이벤트를 감지한 장치는 위치 대신 기준점부터의 누적 거리를 보낼 수 있다. 서버는 그 값을 우선 원본으로 저장하고 위치 기준정보와 결합해 좌표를 계산한다.
 

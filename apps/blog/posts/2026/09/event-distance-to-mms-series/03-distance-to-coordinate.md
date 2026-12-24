@@ -17,8 +17,8 @@ slide: event-distance-to-mms
 
 ## Table Of Contents
 
-> 이전 글: [하드웨어는 한 가지의 데이터를 단 한번만 말한다.](/2026/09/linear-referencing)<br />
-> 다음 글: [이름으로 조인하던 쿼리를 외래키로 바꾸다](/2026/09/2026-09-18-query-tuning)<br />
+> 이전 글: [하드웨어는 한 가지의 데이터를 단 한번만 말한다.](/2026/09/event-distance-to-mms-series/02-linear-referencing)<br />
+> 다음 글: [이름으로 조인하던 쿼리를 외래키로 바꾸다](/2026/09/event-distance-to-mms-series/04-query-tuning)<br />
 > 시리즈: [거리값을 위치로 해석하는 법](/series/event-distance-to-mms)
 
 누적 거리 하나를 좌표로 바꾸려면 같은 경로에 거리와 좌표를 함께 기록한 기준점이 필요하다. 이벤트보다 앞선 점과 뒤에 있는 점을 찾으면 두 점 사이에서 위치를 추정할 수 있다.

@@ -6,7 +6,7 @@ tags:
   - backend
   - event-driven
   - mms
-published: false
+published: true
 date: 2026-09-29
 description: 선로거리로 위치를 계산해 지도 마커와 MMS 본문에 재사용하고, 지도 폴백과 발송 접수·도달 결과 기록까지 현재 구현을 따라간다.
 series: 거리값을 위치로 해석하는 법
@@ -15,8 +15,8 @@ seriesOrder: 5
 
 ## Table Of Contents
 
-> 이전 글: [이름으로 조인하던 쿼리를 외래키로 바꾸다](/2026/09/2026-09-18-query-tuning)<br />
-> 다음 글: [외부 요청과 기록 사이의 틈](/2026/09/event-distance-to-mms-series/04-send-history-and-operations)<br />
+> 이전 글: [이름으로 조인하던 쿼리를 외래키로 바꾸다](/2026/09/event-distance-to-mms-series/04-query-tuning)<br />
+> 다음 글: [외부 요청과 기록 사이의 틈](/2026/09/event-distance-to-mms-series/06-send-history-and-operations)<br />
 > 시리즈: [거리값을 위치로 해석하는 법](/series/event-distance-to-mms)
 
 진동감지센서 이벤트를 받은 담당자는 MMS에서 발생 시각과 유형을 읽고 첨부 지도에서 현장 위치를 확인한다. 서버에서는 센서가 보고한 선로거리로 좌표를 계산하고 그 좌표를 중심으로 지도를 그린다. 본문의 접속점 이름과 주소도 이때 조회한 위치 기준정보에서 가져온다.
